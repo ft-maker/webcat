@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="itcsr2_webcat" Class="ArticoliDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="DBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="wcatalogue" Member="wcatalogues">
+    <Type Name="wcatalogue">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="conto" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="famiglia" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_code" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="db_state" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_sort" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_description" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="db_notes2" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="db_layout" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_page" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_image" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="db_symbol" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="db_freq" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_att" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_next" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_psnext" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_elf" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_pself" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_rl" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_acr" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_connector" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_packagings" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_normes" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_markings" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_application" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_numtref" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_diamt" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_numcond" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_tipo" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_dim" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond1_sez" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_numtref" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_diamt" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_numcond" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_tipo" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_dim" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2_sez" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_numtref" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_diamt" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_numcond" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_tipo" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_dim" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3_sez" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_numtref" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_diamt" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_numcond" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_tipo" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_dim" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4_sez" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_dielet_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_dielet_size" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_foil1_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_foil1_val" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_foil2_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_foil2_val" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_braid1_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_braid1_val" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_braid2_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_braid2_val" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cat" Type="System.Boolean" DbType="Bit NOT NULL" CanBeNull="false" />
+      <Column Name="data" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="utente" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="db_cond1" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_cond1_res" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond2" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_cond2_res" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond3" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_cond3_res" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond4" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_cond4_res" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_diel_insulation" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_colors" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_diel" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_foil1" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_foil2" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_braid1" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_braid2" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="db_sheath1" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath1_diam" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath2" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath2_diam" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath3" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath3_diam" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_armour" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_imped" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_capacity1" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_capacity2" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_velocity" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_screening" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_trasf_imp" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_separator" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_insulation" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_drainwire" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_clamping" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_traction" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_voltage" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_temperature" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_certificates" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_cond_coax" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_carry_tipo" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_carry_dim" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_total_screen" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_sheath_screen" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_test_voltage" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_raggio_curv_int" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_fiber_num" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_fiber_type" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_fiber_size" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_buffer_size" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_stiffener" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_press_test" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_rad_curv_fiber" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_weight" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_notes" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="db_braid1val" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_braid2val" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="db_dielval" Type="System.Double" DbType="Float" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="wfamiglie" Member="wfamiglies">
+    <Type Name="wfamiglie">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="codice" Type="System.String" DbType="VarChar(15) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ordine" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="listino" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="elettrocod" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="nome" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="descr" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="appl" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="nome_en" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="descr_en" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="appl_en" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="nome_de" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="descr_de" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="appl_de" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="utente" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="data" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="wtranslations" Member="wtranslations">
+    <Type Name="wtranslation">
+      <Column Name="id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="word" Type="System.String" DbType="VarChar(255) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="group_name" Type="System.String" DbType="VarChar(255) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="it" Member="ita" Storage="_it" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="en" Member="eng" Storage="_en" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="de" Member="deu" Storage="_de" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="notes" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="data" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="utente" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

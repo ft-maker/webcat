@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 25" name="Articoli">
+  <DataContextMoniker Name="/ArticoliDataContext" />
+  <nestedChildShapes>
+    <classShape Id="17fb08f5-1033-4294-86eb-dbcff7b40d51" absoluteBounds="2.875, 1.5, 2, 23.308657226562502">
+      <DataClassMoniker Name="/ArticoliDataContext/wcatalogue" />
+      <nestedChildShapes>
+        <elementListCompartment Id="aef19a0e-6c94-45c8-88e4-f16ea96f5ca0" absoluteBounds="2.89, 1.96, 1.9700000000000002, 22.7486572265625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="38291a7f-9698-4b32-8737-173bf453218e" absoluteBounds="6.375, 1.5, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/ArticoliDataContext/wfamiglie" />
+      <nestedChildShapes>
+        <elementListCompartment Id="76429b6f-8586-4a59-9f94-f075a7d0d569" absoluteBounds="6.39, 1.96, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="63ea1c83-d86d-4535-b43f-edfb8f7017fe" absoluteBounds="6.375, 5.875, 2, 2.5401025390625">
+      <DataClassMoniker Name="/ArticoliDataContext/wtranslation" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c4c7b584-ff7d-45ad-8125-67a731e2bd52" absoluteBounds="6.39, 6.335, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
