@@ -1,0 +1,1 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="getTS.aspx.cs" Inherits="WebCatV2.getTS" %>
